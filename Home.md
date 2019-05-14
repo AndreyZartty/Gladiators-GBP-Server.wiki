@@ -1,0 +1,27 @@
+# Proyecto #2 - Gladiators                                     
+                                       Instituto Tecnológico de Costa Rica
+
+
+
+                                   Area Académica de Ingeniería en Compitadores
+
+
+
+                                          Jose Solano Mora - 2018102753
+                                       Andrey Sánchez Saborío - 2018148940
+                                         Rubén Salas Ramírez - 2017164846
+                                           Edgar
+                                        
+
+ 
+                                                   Proyecto #2
+ 
+ 
+                                  
+                                    CE2103 - Algoritmos y Estructuras de Datos II
+                                            Prof. Luis Diego Noguera Mora
+ 
+ 
+
+                                                Cartago, Costa Rica
+                                                   Mayo 15, 2019

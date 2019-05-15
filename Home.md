@@ -10,7 +10,7 @@
                                           Jose Solano Mora - 2018102753
                                        Andrey Sánchez Saborío - 2018148940
                                          Rubén Salas Ramírez - 2017164846
-                                           Edgar
+                                       Edgar Gonzales Chacón - 20181561580
                                         
 
  
